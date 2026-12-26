@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-25T10:13:12.947378Z",
-  "latest_snapshot_date": "2026-12-23",
-  "latest_snapshot_file": "tgvmax_2026-12-23.csv",
+  "generated_at_utc": "2026-12-26T09:45:04.405621Z",
+  "latest_snapshot_date": "2026-12-25",
+  "latest_snapshot_file": "tgvmax_2026-12-25.csv",
   "n_rows_raw": 30982479,
   "n_rows_enriched": 1632505,
-  "n_stations": 318,
+  "n_stations": 319,
   "n_rows_proba_global": 31,
   "n_rows_proba_od": 146076,
-  "n_rows_snapshot_today_od": 110489,
+  "n_rows_snapshot_today_od": 110763,
   "n_rows_first_signal_od": 4202
 }
