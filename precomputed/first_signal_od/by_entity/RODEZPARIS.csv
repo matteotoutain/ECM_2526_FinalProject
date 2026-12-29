@@ -1,16 +1,16 @@
 origine,destination,first_open_delta_median,first_open_delta_p25,first_open_delta_p75,n_departure_dates
 ALBI MADELEINE,PARIS (intramuros),6,0,17,14
 ALBI VILLE,PARIS (intramuros),6,0,17,14
-ASSIER,PARIS (intramuros),3,0,29,173
-AUBIN,PARIS (intramuros),3,0,27,184
-CAPDENAC,PARIS (intramuros),3,0,27,184
+ASSIER,PARIS (intramuros),3,0,28,176
+AUBIN,PARIS (intramuros),3,0,26,187
+CAPDENAC,PARIS (intramuros),3,0,26,187
 CARMAUX,PARIS (intramuros),6,0,17,14
-CRANSAC,PARIS (intramuros),3,0,27,184
-FIGEAC,PARIS (intramuros),3,0,27,184
-GRAMAT,PARIS (intramuros),4,1,28,184
+CRANSAC,PARIS (intramuros),3,0,26,187
+FIGEAC,PARIS (intramuros),3,0,26,187
+GRAMAT,PARIS (intramuros),4,1,27,189
 NAUCELLE,PARIS (intramuros),6,0,17,14
-ROCAMADOUR PADIRAC,PARIS (intramuros),4,1,28,184
-RODEZ,PARIS (intramuros),3,0,27,184
-ST CHRISTOPHE,PARIS (intramuros),3,0,27,184
-ST DENIS PRES MARTEL,PARIS (intramuros),4,1,28,184
-VIVIEZ DECAZEVILLE,PARIS (intramuros),3,0,27,184
+ROCAMADOUR PADIRAC,PARIS (intramuros),4,1,27,189
+RODEZ,PARIS (intramuros),3,0,26,187
+ST CHRISTOPHE,PARIS (intramuros),3,0,26,187
+ST DENIS PRES MARTEL,PARIS (intramuros),4,1,27,189
+VIVIEZ DECAZEVILLE,PARIS (intramuros),3,0,26,187
